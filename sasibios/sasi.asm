@@ -1,7 +1,7 @@
 ; SPDX-License-Identifier: MIT
 ; PC-9801 ノーマルモード用の SASI 固定ディスク BIOS（クリーンルームの実装）
 ;
-; 根拠は docs/sasibios_spec.md（仕様書 0.21 版）の 0〜9 節と付録 C、付録 B（DMA のチャネルの選び方。0.14 版で採用）だけ。付録 A は不採用。
+; 根拠は docs/sasibios_spec.md（仕様書 0.21.2 版）の 0〜9 節と付録 C、付録 B（DMA のチャネルの選び方。0.14 版で採用）だけ。付録 A は不採用。
 ; 注の「Qn」は QUESTIONS.md の項目番号で、答えの出た項目は仕様書の付録 D にその節がある。
 ;
 ; 作り方: python3 sasibios/mkrom.py（nasm で組み立て、4 KB の和を 00h に合わせて sasibios/sasi.rom を書く）。
